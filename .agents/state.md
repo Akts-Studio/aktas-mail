@@ -1,6 +1,6 @@
 # Durum — aktas-mail
 
-Güncelleme: 2026-10-24 | Son araç: claude
+Güncelleme: 2026-12-13 | Son araç: claude
 
 ## Hedef
 
@@ -51,7 +51,15 @@ main'e birleştirilmedi.
       port, svg yok, 8 MB, 3 yönlendirme); sanitize izinli görselleri ve satır içi arka planları vekile çeviriyor;
       CSP sabit `img-src data: <origin>`. Testler: sanitize 43, gorsel-proxy 20; gerçek euromsg görseli vekilden geldi.
 
+- [x] **Yeni tasarım canlıda (2026-12-13):** main 19edaf2'den yalnız frontend derlendi, `rsync -rc` ile
+      `/opt/aktas-mail/frontend/dist/` (index-C0JgewjL.js / index-YC9bdRM3.css). Backend ve pm2'ye dokunulmadı;
+      canlı backend `/api/img` ve `/api/storage`'ı zaten sunuyordu. Yedek `/root/aktas-mail-frontend-yedek-2026-12-13.tgz`.
+      `coklu-hesap-hatirla` artık tamamen main'in içinde → "main'den derleyip atma" uyarısı geçersiz.
+
 ## Sıradaki adım
+
+Giriş yaptıktan sonra gelen kutusu/okuyucu/yazma ekranlarını yeni tasarımda gözle kontrol et.
+
 
 Görsel vekilini tarayıcıda gerçek bir pazarlama mailinde dene, sonra commit + dağıtım (nginx `/api/img`'i
 backend'e geçiriyor mu kontrol et).
