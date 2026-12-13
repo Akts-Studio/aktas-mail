@@ -139,12 +139,12 @@ export function MessageView({
      */
     const tasarimli = /bgcolor=|background(-color)?\s*:|<table/i.test(msg.html);
     const koyu = theme === "dark" && !tasarimli;
-    // Gmail paletinin aynı değerleri — iframe içeriden var(--...) göremez
-    const fg = koyu ? "#e3e3e3" : "#1f1f1f";
-    const bg = koyu ? "#1f1f1f" : "#ffffff";
-    const link = koyu ? "#8ab4f8" : "#1a73e8";
-    const cizgi = koyu ? "#3c4043" : "#e0e3e7";
-    const soluk = koyu ? "#9aa0a6" : "#5f6368";
+    // theme.css'teki akts değerleri — iframe içeriden var(--...) göremez
+    const fg = koyu ? "#f5f5f5" : "#121214";
+    const bg = koyu ? "#121212" : "#ffffff";
+    const link = koyu ? "#4d90ff" : "#1a73e8";
+    const cizgi = koyu ? "#252525" : "#e4e4e7";
+    const soluk = koyu ? "#8e8e94" : "#6f6f75";
 
     /**
      * Uzak görsel kararını YALNIZ sunucu veriyor: izin verdiklerini
@@ -176,7 +176,7 @@ export function MessageView({
   */
   html,body{background:transparent}
   body{margin:0;padding:0;
-       font:14px/1.6 "Google Sans",Roboto,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+       font:14px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
        color:${fg};word-wrap:break-word;overflow-wrap:break-word}
   /* Asıl mail kutusu — yüksekliği İÇERİĞE göre */
   .am-govde{background:${bg};color:${fg};padding:16px 24px;border-radius:16px}

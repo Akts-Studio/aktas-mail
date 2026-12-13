@@ -19,7 +19,7 @@ const ANAHTAR = "am_theme";
 /** Tarayıcı çubuğunun rengi — tema ile aynı zemin. */
 const TARAYICI_RENGI: Record<Theme, string> = {
   light: "#ffffff",
-  dark: "#1f1f1f",
+  dark: "#121212",
 };
 
 export function sistemTercihi(): Theme {
